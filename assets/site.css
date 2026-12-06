@@ -466,3 +466,18 @@ h3{line-height:1.1}
 .faq__head h2{margin-bottom:0}
 .faq__img{flex:none;width:clamp(120px,22vw,224px);height:auto;mix-blend-mode:multiply}
 @media (max-width:480px){.faq__head{flex-wrap:wrap}.faq__img{width:148px}}
+
+/* Parrainage */
+.referral__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:start}
+.referral__gains{margin:26px 0 0;border-top:2px solid var(--ink)}
+.referral__gains div{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--rule)}
+.referral__gains dt{font:400 1.5rem/1.05 var(--display);text-transform:uppercase;color:var(--blue)}
+.referral__gains dd{margin:0;color:var(--ink-2)}
+.referral__sheet h3{font-size:clamp(1.5rem,1.2rem + 1vw,2rem);margin:0 0 12px}
+.referral__sheet ul{list-style:none;margin:0 0 22px;padding:0}
+.referral__sheet li{position:relative;padding:10px 0 10px 24px;border-top:1px solid #dde1de;color:var(--ink-2);font-size:16px;line-height:1.5}
+.referral__sheet li::before{content:"✓";position:absolute;left:0;top:10px;font:600 14px/1.6 var(--mono);color:var(--blue)}
+.contact__ref{margin-top:18px;font-size:15.5px}
+.contact__ref a{color:#fff;text-underline-offset:4px}
+@media (max-width:880px){.referral__grid{grid-template-columns:1fr}}
+@media (max-width:520px){.referral__gains div{grid-template-columns:1fr;gap:4px}.referral__sheet .btn{width:100%;justify-content:center}}
