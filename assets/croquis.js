@@ -29,7 +29,8 @@ var CM_SERVICE_INDEX={villa:0,hotel:1,restaurant:2,reception:0};
 function cmHeroMarkup(service){
   if(!service) return CM_DECK;
   var figs=CM_DECK.match(/<figure\b[\s\S]*?<\/figure>/g), n;
-  if(service==='residence') n=cmResidenceScene();
+  if(service==='terrain') n=cmTerrainScene();
+  else if(service==='residence') n=cmResidenceScene();
   else if(service==='reception') n=figs[0].replace(/aria-label="[^"]*"/,'aria-label="Croquis d’une maison neuve"').replace('<figcaption>Villa avant achat</figcaption>','<figcaption>Maison neuve</figcaption>');
   else n=figs[CM_SERVICE_INDEX[service]];
   return '<div class="cm-v-deck">'+n+'</div>';
@@ -89,4 +90,68 @@ function cmInitHero(e){
   if(document.fonts)document.fonts.ready.then(function(){if(alive)align();});
   show(0);
   return function(){alive=false;if(io)io.disconnect();if(ro)ro.disconnect();window.removeEventListener('resize',align);document.removeEventListener('visibilitychange',update);mql.removeEventListener('change',onMotion);t.forEach(function(s){s.removeEventListener('animationend',onEnd)});};
+}
+
+/* ===== Scène « Terrain · Étude de lotissement » (dessin original, même technique de trait) ===== */
+function cmTerrainStrokes(){
+  var out=[];
+  function f2(v){return v.toFixed(2)}
+  function line(x1,y1,x2,y2,cls,delay,w){
+    cls=cls||'';delay=delay||0;w=w||1.15;
+    var dx=x2-x1,dy=y2-y1,len=Math.hypot(dx,dy)||1,ux=dx/len,uy=dy/len;
+    [false,true].forEach(function(echo){
+      var ext=echo?1.65:1.2,off=echo?.8:0,bow=Math.min(len*.025,1.65);
+      var d='M'+f2(x1-ux*ext-uy*off)+' '+f2(y1-uy*ext+ux*off)+' Q'+f2((x1+x2)/2-uy*(bow+off))+' '+f2((y1+y2)/2+ux*(bow+off))+' '+f2(x2+ux*ext-uy*off)+' '+f2(y2+uy*ext+ux*off);
+      out.push('<path class="cm-v-stroke '+cls+(echo?' echo':'')+'" d="'+d+'" pathLength="1" stroke-width="'+(echo?w*.6:w)+'" style="--delay:'+(delay+(echo?.09:0))+'s;--duration:'+Math.min(.8,.18+len/190)+'s"/>');
+    });
+  }
+  function poly(pts,cls,delay,w){for(var i=1;i<pts.length;i++)line(pts[i-1][0],pts[i-1][1],pts[i][0],pts[i][1],cls,delay+(i-1)*.03,w);}
+  function rect(x,y,w,h,delay,sw){poly([[x,y],[x+w,y],[x+w,y+h],[x,y+h],[x,y]],'',delay,sw);}
+  var i,k;
+  /* courbes de niveau */
+  [88,116,144,172,200,228,256].forEach(function(y0,j){
+    var pts=[];for(var x=18;x<=424;x+=29){pts.push([x,y0+Math.sin(x/62+j*.9)*9+Math.cos(x/31+j)*3]);}
+    poly(pts,'guide',.05+j*.06,.6);
+  });
+  /* limites de la parcelle */
+  poly([[40,70],[330,52],[410,118],[392,262],[70,276],[28,180],[40,70]],'',.35,1.45);
+  /* voie d'accès et aire de retournement */
+  var L=[[146,296],[158,262],[180,218],[202,178],[214,150]], R=[[166,296],[177,262],[198,220],[220,182],[232,152]];
+  poly(L,'',.9,1.15); poly(R,'',.95,1.15);
+  var cx=223,cy=136,cr=17.5,arc=[];for(k=0;k<=14;k++){var a=(122.7+k*(420.6-122.7)/14)*Math.PI/180;arc.push([cx+Math.cos(a)*cr,cy+Math.sin(a)*cr]);}
+  poly(arc,'',1.1,1.1);
+  for(i=0;i<5;i++){var p=L[i],q=R[i];line((p[0]+q[0])/2,p[1]+2,(p[0]+q[0])/2+1,p[1]-6,'shade',1.25+i*.04,.55);}
+  /* découpage des lots */
+  poly([[180,218],[47,226]],'',1.45,1); poly([[202,178],[31,152]],'',1.5,1); poly([[206,128],[112,63]],'',1.55,1);
+  poly([[198,220],[397,214]],'',1.6,1); poly([[220,182],[403,170]],'',1.65,1); poly([[240,130],[346,65]],'',1.7,1);
+  /* cotes */
+  line(52,239,170,234,'guide',1.8,.6); line(52,235,52,243,'guide',1.82,.6); line(170,230,170,238,'guide',1.84,.6);
+  /* implantations de maisons */
+  [[82,178,40,24],[270,188,46,26],[118,92,38,22],[300,98,34,22]].forEach(function(b,j){
+    rect(b[0],b[1],b[2],b[3],1.9+j*.12,1.2);
+    for(var x=b[0]+4;x<b[0]+b[2]-2;x+=5)line(x,b[1]+2,x+4,b[1]+b[3]-2,'shade',2.25+j*.1+(x-b[0])/400,.5);
+  });
+  /* piscine */
+  rect(326,228,26,15,2.4,1); line(330,235,348,235,'shade',2.55,.6);
+  /* plateformes à terrasser : hachures et mur de soutènement */
+  for(i=0;i<9;i++)line(58+i*9,252,64+i*9,244,'shade',2.6+i*.03,.55);
+  poly([[56,256],[140,252]],'',2.6,1.3); for(i=0;i<7;i++)line(60+i*12,256,60+i*12,260,'shade',2.75+i*.02,.6);
+  for(i=0;i<7;i++)line(282+i*9,150,288+i*9,142,'shade',2.7+i*.03,.55);
+  /* nord et échelle */
+  poly([[392,92],[400,64],[408,92],[400,86],[392,92]],'',2.9,.9); line(400,64,400,56,'',2.95,.8);
+  line(36,288,112,288,'',3,.9); for(i=0;i<5;i++)line(36+i*19,284,36+i*19,292,'',3.02+i*.02,.7);
+  for(i=0;i<2;i++)for(k=0;k<4;k++)line(37+i*38+k*4.5,286,39+i*38+k*4.5,290,'shade',3.1,.5);
+  /* végétation */
+  [[372,252],[24,212],[250,272]].forEach(function(t,j){
+    var x=t[0],y=t[1];
+    poly([[x,y],[x+2,y-22],[x-2,y-40]],'',2.2+j*.1,1);
+    [[-18,-30],[-12,-46],[2,-52],[16,-46],[20,-32]].forEach(function(e,m){poly([[x-2,y-40],[x-2+e[0]/2,y-40+(e[1]+40)/2-6],[x-2+e[0],y-40+e[1]+40]],'',2.3+j*.1+m*.03,.8);});
+  });
+  return out.join('');
+}
+function cmTerrainScene(){
+  return '<figure class="cm-v-scene" role="img" aria-label="Croquis d’un terrain : courbes de niveau, découpage en lots, voie d’accès, maisons implantées et zones à terrasser" style="--palm-x:372px;--palm-y:212px">\n'+
+  ' <figcaption>Terrain · Étude de lotissement</figcaption>\n <div class="cm-v-stage">\n  <div class="cm-v-picture">\n'+
+  '   <svg class="cm-v-sketch" xmlns="http://www.w3.org/2000/svg" viewBox="0 30 432 266" aria-hidden="true" focusable="false"><g>'+cmTerrainStrokes()+'</g></svg>\n'+
+  '   <div class="cm-v-scan" aria-hidden="true"></div>\n  </div>\n  <svg class="cm-v-links" aria-hidden="true" focusable="false"></svg>\n  <div class="cm-v-side"></div>\n </div>\n</figure>';
 }
