@@ -320,7 +320,7 @@ T = {
 318: "Auditorías de villas, hoteles, residenciales, restaurantes y bares. Anoto lo que veo, mido lo accesible y entrego un informe con fotos y prioridades. Las soluciones y su costo estimado se pueden añadir como opción.",
 319: "⟦A2⟧Pedir una auditoría ⟦S0⟧</a> ⟦A3⟧Ver las auditorías ⟦S1⟧</a>",
 320: "DOS SITUACIONES",
-321: "⟦A2⟧⟦S0⟧<span>Antes de firmar</span><strong>Usted compra<br/>o invierte.</strong><small>Estado visible del bien, reparaciones a prever, preguntas a hacer antes de comprometerse.</small></a> ⟦A3⟧⟦S1⟧<span>Ya en funcionamiento</span><strong>Usted es propietario<br/>u operador.</strong><small>Lo que viven sus clientes, defectos que empeoran, prioridades de mantenimiento.</small></a>",
+321: "⟦A2⟧⟦S0⟧<span>Antes de firmar</span><strong>Usted compra<br/>o invierte.</strong><small>Casa, villa o terreno: estado del bien, trabajos a prever, lo que podrá construir.</small></a> ⟦A3⟧⟦S1⟧<span>Ya en funcionamiento</span><strong>Usted es propietario<br/>u operador.</strong><small>Lo que viven sus clientes, defectos que empeoran, prioridades de mantenimiento.</small></a>",
 322: "Siete tipos de auditoría",
 323: "<span>Vivienda</span>",
 324: "Villa",
@@ -496,6 +496,7 @@ T = {
 508: "Piscina: juntas del vaso",
 }
 EXTRA = {
+"⟦A0⟧Terrain &amp; lotissement</a>": "⟦A0⟧Terreno y lotificación</a>",
 "Parcours": "Trayectoria",
 "Croquis d’une maison neuve": "Croquis de una vivienda nueva",
 "Croquis d’un terrain : courbes de niveau, découpage en lots, voie d’accès, maisons implantées et zones à terrasser": "Croquis de un terreno: curvas de nivel, división en lotes, calle de acceso, casas ubicadas y zonas a nivelar",
