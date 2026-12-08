@@ -481,3 +481,10 @@ h3{line-height:1.1}
 .contact__ref a{color:#fff;text-underline-offset:4px}
 @media (max-width:880px){.referral__grid{grid-template-columns:1fr}}
 @media (max-width:520px){.referral__gains div{grid-template-columns:1fr;gap:4px}.referral__sheet .btn{width:100%;justify-content:center}}
+
+/* Carte « Terrain & lotissement » : courbes de niveau, altitudes en bleu au survol */
+.family-grid .topo{display:block;width:100%;height:220px;background:var(--sheet)}
+.topo-num text{font:600 14px/1 var(--mono);fill:var(--ink);stroke:var(--sheet);stroke-width:4.5px;paint-order:stroke;transition:fill .4s}
+.topo-maj{transition:stroke .4s}
+.family-grid a:hover .topo-num text,.family-grid a:focus-visible .topo-num text{fill:var(--blue)}
+@media (max-width:520px){.family-grid .topo{height:210px}}
