@@ -143,7 +143,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offse
 .entry{background:var(--paper-2)}
 .entry__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,48px)}
 .entry__grid a{display:grid;align-content:start;gap:12px;text-decoration:none;border-top:2px solid var(--ink);padding:24px 0 8px}
-.entry__grid img{width:150px;height:auto;filter:brightness(0) drop-shadow(0 0 0 #222) drop-shadow(0 0 0 #222);margin-bottom:4px}
 .entry__grid span{font:600 12.5px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
 .entry__grid strong{font:400 clamp(1.8rem,1.4rem + 1.6vw,2.7rem)/1 var(--display);text-transform:uppercase}
 .entry__grid small{font-size:16.5px;line-height:1.55;color:var(--ink-2);max-width:42ch}

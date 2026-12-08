@@ -320,7 +320,7 @@
 "Audits de villas, hôtels, résidences, restaurants et bars. Je constate, je mesure ce qui est accessible et je remets un rapport photo avec les priorités. Les solutions et leur coût estimatif peuvent être chiffrés en option.",
 "⟦A2⟧Demander un audit ⟦S0⟧</a> ⟦A3⟧Voir les audits ⟦S1⟧</a>",
 "DEUX SITUATIONS",
-"⟦A2⟧⟦S0⟧<span>Avant de signer</span><strong>Vous achetez<br/>ou investissez.</strong><small>Maison, villa ou terrain : état du bien, travaux à prévoir, ce que vous pourrez construire.</small></a> ⟦A3⟧⟦S1⟧<span>Déjà en activité</span><strong>Vous êtes propriétaire<br/>ou exploitant.</strong><small>Ce que vivent vos clients, les défauts qui s’aggravent, les priorités d’entretien.</small></a>",
+"⟦A0⟧<span>Avant de signer</span><strong>Vous achetez<br/>ou investissez.</strong><small>Maison, villa ou terrain : état du bien, travaux à prévoir, ce que vous pourrez construire.</small></a> ⟦A1⟧<span>Déjà en activité</span><strong>Vous êtes propriétaire<br/>ou exploitant.</strong><small>Ce que vivent vos clients, les défauts qui s’aggravent, les priorités d’entretien.</small></a>",
 "Sept familles d’audit",
 "<span>Habitat</span>",
 "Villa",
