@@ -36,7 +36,7 @@
     var tick=function(){ if(!userPaused && !hover && !document.hidden && inView) go(1); };
     var start=function(){clearInterval(timer); timer=setInterval(tick,3800);};
     start();
-    var syncBtn=function(){btnPause.setAttribute('aria-label',userPaused?'Relancer le carrousel':'Mettre en pause le carrousel');btnPause.querySelector('.i-pause').hidden=userPaused;btnPause.querySelector('.i-play').hidden=!userPaused;};
+    var syncBtn=function(){var L=document.documentElement.lang,lb={fr:['Relancer le carrousel','Mettre en pause le carrousel'],en:['Resume the carousel','Pause the carousel'],es:['Reanudar el carrusel','Pausar el carrusel']}[L]||['Relancer le carrousel','Mettre en pause le carrousel'];btnPause.setAttribute('aria-label',userPaused?lb[0]:lb[1]);btnPause.querySelector('.i-pause').hidden=userPaused;btnPause.querySelector('.i-play').hidden=!userPaused;};
     syncBtn();
     btnPause.addEventListener('click',function(){userPaused=!userPaused;syncBtn();});
     prev.addEventListener('click',function(){go(-1);start();});
