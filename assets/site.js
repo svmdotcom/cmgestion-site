@@ -58,3 +58,5 @@
     }
   }
 })();
+
+(function(){var c=document.querySelector('.about__closing');if(!c||!('IntersectionObserver' in window))return;c.setAttribute('data-wait','');var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){c.removeAttribute('data-wait');io.disconnect();}},{threshold:.4});io.observe(c);})();

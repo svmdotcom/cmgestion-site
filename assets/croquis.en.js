@@ -80,7 +80,7 @@ function cmInitHero(e){
   }
   function update(){var fig=t[active], playing=inView&&!document.hidden&&!mql.matches;fig.classList.toggle('is-paused',!playing);if(playing)fig.classList.add('on');}
   function show(index){t[active].classList.remove('on');t[active].hidden=true;active=index;var c=t[active];hydrate(active);c.hidden=false;void c.offsetWidth;align();update();}
-  var onEnd=function(ev){if((t.length>1||e.dataset.serviceScene==='residence')&&ev.target===ev.currentTarget&&ev.animationName==='cm-v-out'&&ev.currentTarget===t[active]&&!mql.matches)show((active+1)%t.length);};
+  var rounds=0;var onEnd=function(ev){if((t.length>1||e.dataset.serviceScene==='residence')&&ev.target===ev.currentTarget&&ev.animationName==='cm-v-out'&&ev.currentTarget===t[active]&&!mql.matches){if(++rounds>=t.length*2){e.setAttribute('data-done','');show(0);}else show((active+1)%t.length);}};
   t.forEach(function(s){s.addEventListener('animationend',onEnd)});
   var io,ro,alive=true;
   if('IntersectionObserver' in window){io=new IntersectionObserver(function(en){inView=en[0].isIntersecting;update();});io.observe(deckEl);}else inView=true;
