@@ -5,7 +5,7 @@ T = {
 3: "Legal notice and contact details for CM Gestión.",
 4: "CM Gestión monogram · Audit & Inspection",
 5: "CM Gestión · Audit & Inspection",
-6: "⟦A1⟧⟦S0⟧<span><strong>CM GESTIÓN</strong><small>AUDIT &amp; INSPECTION</small></span></a>",
+6: "⟦A1⟧⟦S0⟧<span><strong>CM GESTIÓN</strong><small>AUDIT &amp; INSPECTION</small></span><span class=\"sr-only\">, home</span></a>",
 7: "⟦A0⟧Audits</a>⟦A1⟧Pricing</a>⟦A2⟧Reports</a>⟦A3⟧About</a>⟦A4⟧Contact</a>",
 8: "⟦A1⟧⟦S0⟧<span>WhatsApp</span></a>",
 9: "⟦A0⟧Home</a>",
@@ -21,7 +21,7 @@ T = {
 19: "⟦A0⟧Home</a>⟦A1⟧Audits</a>⟦A2⟧Pricing</a>⟦A3⟧Sample reports</a>⟦A4⟧About</a>⟦A5⟧Contact</a>",
 20: "Company being registered in the Dominican Republic.",
 21: "⟦A0⟧+1 829 725 3344</a>⟦A1⟧contact@cmgestion.do</a>⟦A2⟧Legal notice</a>",
-22: "CM Gestión · Audit & Inspection, home",
+22: "CM Gestión Audit & Inspection, home",
 23: "Main navigation",
 24: "Message on WhatsApp",
 25: "Hello, I would like a quote for an audit. Property type: … Location: … Preferred date: …",
@@ -496,6 +496,7 @@ T = {
 508: "Pool: tile joints",
 }
 EXTRA = {
+"Parcours": "Background",
 "Croquis d’une maison neuve": "Sketch of a new home",
 "Croquis d’un terrain : courbes de niveau, découpage en lots, voie d’accès, maisons implantées et zones à terrasser": "Sketch of a plot of land: contour lines, lots, access road, houses placed and areas to level",
 "Croquis d’une résidence : quatre constats illustratifs": "Sketch of a residential complex: four illustrative findings",

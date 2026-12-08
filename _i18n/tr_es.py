@@ -5,7 +5,7 @@ T = {
 3: "Aviso legal y datos de contacto de CM Gestión.",
 4: "Monograma CM Gestión · Auditoría y control",
 5: "CM Gestión · Auditoría y control",
-6: "⟦A1⟧⟦S0⟧<span><strong>CM GESTIÓN</strong><small>AUDITORÍA Y CONTROL</small></span></a>",
+6: "⟦A1⟧⟦S0⟧<span><strong>CM GESTIÓN</strong><small>AUDITORÍA Y CONTROL</small></span><span class=\"sr-only\">, inicio</span></a>",
 7: "⟦A0⟧Auditorías</a>⟦A1⟧Tarifas</a>⟦A2⟧Informes</a>⟦A3⟧Sobre mí</a>⟦A4⟧Contacto</a>",
 8: "⟦A1⟧⟦S0⟧<span>WhatsApp</span></a>",
 9: "⟦A0⟧Inicio</a>",
@@ -21,7 +21,7 @@ T = {
 19: "⟦A0⟧Inicio</a>⟦A1⟧Auditorías</a>⟦A2⟧Tarifas</a>⟦A3⟧Ejemplos de informes</a>⟦A4⟧Sobre mí</a>⟦A5⟧Contacto</a>",
 20: "Empresa en proceso de registro en la República Dominicana.",
 21: "⟦A0⟧+1 829 725 3344</a>⟦A1⟧contact@cmgestion.do</a>⟦A2⟧Aviso legal</a>",
-22: "CM Gestión · Auditoría y control, inicio",
+22: "CM Gestión Auditoría y control, inicio",
 23: "Navegación principal",
 24: "Escribir por WhatsApp",
 25: "Hola, quisiera una cotización para una auditoría. Tipo de inmueble: … Lugar: … Fecha deseada: …",
@@ -496,6 +496,7 @@ T = {
 508: "Piscina: juntas del vaso",
 }
 EXTRA = {
+"Parcours": "Trayectoria",
 "Croquis d’une maison neuve": "Croquis de una vivienda nueva",
 "Croquis d’un terrain : courbes de niveau, découpage en lots, voie d’accès, maisons implantées et zones à terrasser": "Croquis de un terreno: curvas de nivel, división en lotes, calle de acceso, casas ubicadas y zonas a nivelar",
 "Croquis d’une résidence : quatre constats illustratifs": "Croquis de un residencial: cuatro hallazgos ilustrativos",
