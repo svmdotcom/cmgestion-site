@@ -320,7 +320,7 @@ T = {
 318: "Audits of villas, hotels, residential complexes, restaurants and bars. I record what I see, measure what is accessible and deliver a photo report with priorities. Solutions and their estimated cost can be added as an option.",
 319: "⟦A2⟧Request an audit ⟦S0⟧</a> ⟦A3⟧See the audits ⟦S1⟧</a>",
 320: "TWO SITUATIONS",
-321: "⟦A2⟧⟦S0⟧<span>Before signing</span><strong>You are buying<br/>or investing.</strong><small>House, villa or land: condition of the property, work to plan for, what you will be able to build.</small></a> ⟦A3⟧⟦S1⟧<span>Already operating</span><strong>You are the owner<br/>or operator.</strong><small>What your guests experience, defects getting worse, maintenance priorities.</small></a>",
+321: "⟦A0⟧<span>Before signing</span><strong>You are buying<br/>or investing.</strong><small>House, villa or land: condition of the property, work to plan for, what you will be able to build.</small></a> ⟦A1⟧<span>Already operating</span><strong>You are the owner<br/>or operator.</strong><small>What your guests experience, defects getting worse, maintenance priorities.</small></a>",
 322: "Seven types of audit",
 323: "<span>Home</span>",
 324: "Villa",
