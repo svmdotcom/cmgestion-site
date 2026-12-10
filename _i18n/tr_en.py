@@ -498,7 +498,6 @@ T = {
 EXTRA = {
 "https://cmgestion.do/partage.jpg": "https://cmgestion.do/partage-en.jpg",
 "Audit avant achat à Las Terrenas : maison de plain-pied et logo CM Gestión": "Pre-purchase inspection in Las Terrenas: single-storey house and CM Gestión logo",
-"<strong>Offre de lancement : −30 % pour les 5 premiers clients</strong>, sur les prestations avec rapport, jusqu’au 31 mars 2027. En échange, un avis écrit sur Google ou Facebook et votre accord pour publier le rapport sans nom ni adresse. Non cumulable avec le parrainage.": "<strong>Launch offer: 30% off for the first 5 clients</strong>, on services with a report, until 31 March 2027. In return, a written review on Google or Facebook and your consent to publish the report without name or address. Cannot be combined with the referral offer.",
 "<strong>Dès 400 USD</strong>": "<strong>From 400 USD</strong>",
 "Inspection avec rapport écrit : jusqu’à 100 m², puis 2 USD par m² supplémentaire. Visite express sans rapport : 150 à 200 USD.": "Inspection with a written report: up to 100 m², then 2 USD per additional m². Express visit without a report: 150 to 200 USD.",
 "⟦A0⟧Terrain &amp; lotissement</a>": "⟦A0⟧Land &amp; subdivision</a>",
