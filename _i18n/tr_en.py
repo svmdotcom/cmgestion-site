@@ -496,6 +496,8 @@ T = {
 508: "Pool: tile joints",
 }
 EXTRA = {
+"<strong>Dès 400 USD</strong>": "<strong>From 400 USD</strong>",
+"Inspection avec rapport écrit : jusqu’à 100 m², puis 2 USD par m² supplémentaire. Visite express sans rapport : 150 à 200 USD.": "Inspection with a written report: up to 100 m², then 2 USD per additional m². Express visit without a report: 150 to 200 USD.",
 "⟦A0⟧Terrain &amp; lotissement</a>": "⟦A0⟧Land &amp; subdivision</a>",
 "Parcours": "Background",
 "Croquis d’une maison neuve": "Sketch of a new home",
