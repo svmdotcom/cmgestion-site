@@ -511,3 +511,9 @@ h3{line-height:1.1}
 .brand{min-height:44px}
 .footer__nav a,.footer__contact a{padding-block:4px}
 #cm-villa-preview[data-done] .cm-v-scene.on{animation:none}
+/* Zones tactiles d'au moins 44 px sur téléphone */
+@media (max-width:760px){
+  .lang-switch a,.btn--sm,.actions .text-link,.process__links a,.footer__nav a,.footer__contact a{min-height:44px;display:inline-flex;align-items:center}
+  .lang-switch a{min-width:32px;justify-content:center}
+  .contact__list a{padding-block:10px 4px}
+}

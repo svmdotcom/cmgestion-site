@@ -496,6 +496,8 @@ T = {
 508: "Piscina: juntas del vaso",
 }
 EXTRA = {
+"https://cmgestion.do/partage.jpg": "https://cmgestion.do/partage-es.jpg",
+"Audit avant achat à Las Terrenas : maison de plain-pied et logo CM Gestión": "Inspección antes de comprar en Las Terrenas: casa de una planta y logo de CM Gestión",
 "<strong>Offre de lancement : −30 % pour les 5 premiers clients</strong>, sur les prestations avec rapport, jusqu’au 31 mars 2027. En échange, un avis écrit sur Google ou Facebook et votre accord pour publier le rapport sans nom ni adresse. Non cumulable avec le parrainage.": "<strong>Oferta de lanzamiento: 30 % de descuento para los 5 primeros clientes</strong>, en los servicios con informe, hasta el 31 de marzo de 2027. A cambio, una reseña escrita en Google o Facebook y su autorización para publicar el informe sin nombre ni dirección. No acumulable con el programa de recomendación.",
 "<strong>Dès 400 USD</strong>": "<strong>Desde 400 USD</strong>",
 "Inspection avec rapport écrit : jusqu’à 100 m², puis 2 USD par m² supplémentaire. Visite express sans rapport : 150 à 200 USD.": "Inspección con informe escrito: hasta 100 m², luego 2 USD por m² adicional. Visita exprés sin informe: 150 a 200 USD.",
