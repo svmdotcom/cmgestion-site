@@ -78,7 +78,7 @@ def wa_text(href):
     q = parse_qs(u.query)
     return q.get('text', [None])[0]
 
-HEAD_META = [('name','description'),('property','og:title'),('property','og:description'),('property','og:image:alt'),('property','og:site_name')]
+HEAD_META = [('name','description'),('property','og:title'),('property','og:description'),('property','og:image'),('property','og:image:alt'),('property','og:site_name')]
 
 def segments_of(soup):
     segs = []
