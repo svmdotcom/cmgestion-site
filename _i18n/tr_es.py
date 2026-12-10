@@ -496,6 +496,8 @@ T = {
 508: "Piscina: juntas del vaso",
 }
 EXTRA = {
+"<strong>Dès 400 USD</strong>": "<strong>Desde 400 USD</strong>",
+"Inspection avec rapport écrit : jusqu’à 100 m², puis 2 USD par m² supplémentaire. Visite express sans rapport : 150 à 200 USD.": "Inspección con informe escrito: hasta 100 m², luego 2 USD por m² adicional. Visita exprés sin informe: 150 a 200 USD.",
 "⟦A0⟧Terrain &amp; lotissement</a>": "⟦A0⟧Terreno y lotificación</a>",
 "Parcours": "Trayectoria",
 "Croquis d’une maison neuve": "Croquis de una vivienda nueva",
